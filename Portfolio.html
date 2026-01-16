@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsh Yewandge | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+ /* no-repeat center center/cover; */
+  color: black;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, rgba(0,120,215,0.8), rgba(0,95,163,0.8));
+  animation: fadeDown 1.2s ease-in-out;
+}
+
+header h1 {
+  font-size: 2.7em;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1.3em;
+  margin-top: 6px;
+}
+
+
+nav {
+  background: rgba(0, 95, 163, 0.8);
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+}
+
+
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #00c3ff;
+}
+
+
+.skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  background: rgba(0, 120, 215, 0.8);
+  padding: 10px 18px;
+  border-radius: 25px;
+  margin: 7px;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+.skills li:hover {
+  background: rgba(0, 180, 255, 1);
+  transform: scale(1.05);
+}
+
+
+.project {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.15);
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.25);
+}
+
+
+button {
+  background: #00c3ff;
+  color: #000;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0086b3;
+  color: white;
+  transform: scale(1.08);
+}
+
+
+footer {
+  text-align: center;
+  padding: 18px;
+  background: rgba(0, 95, 163, 0.8);
+  color: white;
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(25px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeDown {
+  from {opacity: 0; transform: translateY(-25px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
+@media(max-width: 600px) {
+  header h1 {
+    font-size: 2.2em;
+  }
+
+  .skills ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Adarsh Yewandge</h1>
+  <p>Front-End Developer | HTML • CSS • JavaScript</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="glass">
+    <h2>About Me</h2>
+    <p>Hello! I'm <b>Adarsh Yewandge</b>, a passionate front-end developer focused on creating clean and user-friendly web interfaces. I enjoy learning modern technologies and building responsive designs that work beautifully on all devices.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="glass">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>Core Java</li>
+      <li>SQL</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="glass">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>A responsive personal portfolio showcasing my work and resume.</p>
+    </div>
+
+    <div class="project">
+      <h3>Movie Booking System</h3>
+      <p>Users can book movie tickets & choose seats using only HTML & CSS.</p>
+    </div>
+
+    <div class="project">
+      <h3>Library Management System</h3>
+      <p>Built using Oracle Database — Insert, Update, Delete queries implemented.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="glass">
+    <h2>Contact</h2>
+    <p>Email: <b>yewandgeadarsh@gmail.com</b></p>
+    <p>
+  LinkedIn: 
+  <a href="https://www.linkedin.com/in/adarsh-yewandge-65b02a361" target="_blank">
+    <b>linkedin.com/in/adarsh-yewandge-65b02a361</b>
+  </a>
+</p>
+
+    <a href="../Assetes/Adarsh3.0 Resume.pdf" download>
+      <button>Download Resume</button>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Adarsh Yewandge | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
